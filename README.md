@@ -108,8 +108,6 @@ Kendriya Vidyalaya
 
 📧 **Email:** srayush619@gmail.com
 
-💻 **GitHub:** [GitHub](https://github.com/ChampuVrish)
-
 🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ayush-srv-b69128455/)
 
 ---
